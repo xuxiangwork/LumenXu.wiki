@@ -1,1 +1,1 @@
-Welcome to the LumenXu wiki!
+# 安装
