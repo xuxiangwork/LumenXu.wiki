@@ -32,5 +32,5 @@ return $app;
 
 ---
 总结参考自  
-[1]:[Lumen Storage](https://laracasts.com/discuss/channels/lumen/lumen-storage) 
+[1]:[Lumen Storage](https://laracasts.com/discuss/channels/lumen/lumen-storage)  
 [2]:[Adding Laravel's Storage facade into Lumen](https://nicksilvestro.net/2016/05/28/adding-laravels-storage-facade-into-lumen/)
